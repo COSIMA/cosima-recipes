@@ -1,0 +1,74 @@
+# Map the different names and email addresses that the same person has
+# committed under to one canonical identity, so that `git shortlog -sne`,
+# `git blame` and contributor counts treat them as one person.
+# Format: Canonical Name <canonical@email> Commit Name <commit@email>
+# See https://git-scm.com/docs/gitmailmap
+Abhishek Savita <as7904@vdi-n26.novalocal> Abhishek Savita <as7904@gadi-login-04.gadi.nci.org.au>
+Adele Morrison <adele.morrison@anu.edu.au> akm157 <adele.morrison@anu.edu.au>
+Andy Hogg <Andy.Hogg@anu.edu.au> andy <Andy.Hogg@anu.edu.au>
+Andy Hogg <Andy.Hogg@anu.edu.au> Andy Hogg <amh157@gadi-login-04.gadi.nci.org.au>
+Andy Hogg <Andy.Hogg@anu.edu.au> Andy Hogg <amh157@gadi-login-03.gadi.nci.org.au>
+Andy Hogg <Andy.Hogg@anu.edu.au> Andy Hogg <amh157@gadi-cpu-clx-2125.gadi.nci.org.au>
+Angus Gibson <angus@agibson.me> Angus Gibson <github@angus.agibson.me>
+Anton Steketee <79179784+anton-seaice@users.noreply.github.com> anton-seaice <anton.steketee@anu.edu.au>
+Anton Steketee <79179784+anton-seaice@users.noreply.github.com> anton-climate <anton.steketee@anu.edu.au>
+Anupiya Ellepola <117201968+AVEllepola@users.noreply.github.com> AVEllepola <117201968+AVEllepola@users.noreply.github.com>
+Charles Turner <52199577+charles-turner-1@users.noreply.github.com> Charles Turner <charles.turner@anu.edu.au>
+Claire Yung <61528379+claireyung@users.noreply.github.com> claireyung <61528379+claireyung@users.noreply.github.com>
+Claire Yung <61528379+claireyung@users.noreply.github.com> Claire Yung <cy8964@vdi-n17.novalocal>
+Claire Yung <61528379+claireyung@users.noreply.github.com> Claire Yung <cy8964@vdi-n14.novalocal>
+Claire Yung <61528379+claireyung@users.noreply.github.com> Claire Yung <cy8964@gadi-login-08.gadi.nci.org.au>
+Claire Yung <61528379+claireyung@users.noreply.github.com> Claire Yung <cy8964@vdi-n24.novalocal>
+Claire Yung <61528379+claireyung@users.noreply.github.com> Claire Yung <u6066740@anu.edu.au>
+Claire Yung <61528379+claireyung@users.noreply.github.com> Claire Yung <cy8964@vdi-n15.novalocal>
+Denisse Fierro-Arcos <lidefi87@hotmail.com> Lidefi87 <lidefi87@hotmail.com>
+Dhruv Bhagtani <dhruvbhagtani@gmail.com> dhruvbhagtani <dhruvbhagtani@gmail.com>
+Dougie Squire <42455466+dougiesquire@users.noreply.github.com> dougiesquire <dougiesquire@gmail.com>
+Dougie Squire <42455466+dougiesquire@users.noreply.github.com> dougiesquire <dougiesquire@users.noreply.github.com>
+Edward Doddridge <edoddridge@users.noreply.github.com> Ed Doddridge <edoddridge@users.noreply.github.com>
+Edward Doddridge <edoddridge@users.noreply.github.com> Edward Doddridge <Edward.Doddridge@utas.edu.au>
+Edward Doddridge <edoddridge@users.noreply.github.com> Edward Doddridge <ed7737@gadi-login-02.gadi.nci.org.au>
+Edward Doddridge <edoddridge@users.noreply.github.com> Edward Doddridge <ed7737@gadi-login-01.gadi.nci.org.au>
+Ellie Ong <54887782+ongqingyee@users.noreply.github.com> ongqingyee <54887782+ongqingyee@users.noreply.github.com>
+Ellie Ong <54887782+ongqingyee@users.noreply.github.com> Qing Yee Ellie Ong <qo9901@gadi-login-05.gadi.nci.org.au>
+Ellie Ong <54887782+ongqingyee@users.noreply.github.com> Qing Yee Ellie Ong <qo9901@gadi-cpu-bdw-0147.gadi.nci.org.au>
+Ellie Ong <54887782+ongqingyee@users.noreply.github.com> Qing Yee Ellie Ong <qo9901@gadi-cpu-bdw-0063.gadi.nci.org.au>
+Fabio Boeira Dias <fabeobd@gmail.com> Fabio Dias <fbd581@gadi-login-06.gadi.nci.org.au>
+Fabio Boeira Dias <fabeobd@gmail.com> Fabio Dias <fbd581@gadi-login-04.gadi.nci.org.au>
+Fabio Boeira Dias <fabeobd@gmail.com> Fabio Dias <fbd581@gadi-login-02.gadi.nci.org.au>
+Hangyu Meng <91594253+Hangyum@users.noreply.github.com> Hangyu Meng <hm1221@nci.org.au>
+Hannah Dawson <62230733+hrsdawson@users.noreply.github.com> Hannah <62230733+hrsdawson@users.noreply.github.com>
+James Munroe <jmunroe@mun.ca> James Munroe <jm0634@gadi-cpu-clx-0715.gadi.nci.org.au>
+Jan Zika <36120621+janzika@users.noreply.github.com> janzika <36120621+janzika@users.noreply.github.com>
+Jan Zika <36120621+janzika@users.noreply.github.com> Jan Zika <jz2400@vdi-n19.novalocal>
+Jemma Jeffree <98864717+jemmajeffree@users.noreply.github.com> jemmajeffree <98864717+jemmajeffree@users.noreply.github.com>
+Jemma Jeffree <98864717+jemmajeffree@users.noreply.github.com> jemmajeffree <jj8842@gadi-cpu-bdw-0003.gadi.nci.org.au>
+Josué Martínez-Moreno <josue.martinezmoreno@anu.edu.au> Josué Martínez Moreno <josue.martinezmoreno@anu.edu.au>
+Julia Neme <julia-neme@users.noreply.github.com> Julia Neme <julia.neme@anu.edu.au>
+Julia Neme <julia-neme@users.noreply.github.com> julia-neme <j.neme@unsw.edu.au>
+Julia Neme <julia-neme@users.noreply.github.com> Julia Neme <j.neme@unsw.edu.au>
+Julia Neme <julia-neme@users.noreply.github.com> Julia Neme <juli.neme94@gmail.com>
+Julia Neme <julia-neme@users.noreply.github.com> julia-neme <julia.neme@anu.edu.au>
+Katja Curtin <katjacurtin@gmail.com> Katja Curtin <kc5856@gadi-login-05.gadi.nci.org.au>
+Katja Curtin <katjacurtin@gmail.com> Katja Curtin <kc5856@gadi-cpu-bdw-0012.gadi.nci.org.au>
+Katja Curtin <katjacurtin@gmail.com> KZCurtin <katjacurtin@gmail.com>
+Luwei Yang <luwei.yang@anu.edu.au> Luwei Yang <lxy581@gadi-login-04.gadi.nci.org.au>
+Luwei Yang <luwei.yang@anu.edu.au> Luwei <luwei.yang@anu.edu.au>
+Madi Rosevear <madelaine.gamblerosevear@utas.edu.au> Madi Rosevear <mxr581@gadi-login-07.gadi.nci.org.au>
+Madi Rosevear <madelaine.gamblerosevear@utas.edu.au> Madi Rosevear <mxr581@gadi-login-04.gadi.nci.org.au>
+Madi Rosevear <madelaine.gamblerosevear@utas.edu.au> Madi Rosevear <mxr581@gadi-login-01.gadi.nci.org.au>
+Marc White <marc.white@anu.edu.au> Marc White <mwhite1206@gmail.com>
+Matthis Auger <68908668+MatthisAuger@users.noreply.github.com> MatthisAuger <68908668+MatthisAuger@users.noreply.github.com>
+Max Proft <u5190335@anu.edu.au> max <u5190335@anu.edu.au>
+Minghang Li <24727729+minghangli-uni@users.noreply.github.com> minghang.li <24727729+minghangli-uni@users.noreply.github.com>
+Navid C. Constantinou <navidcy@users.noreply.github.com> Navid Constantinou <navidcy@gmail.com>
+Navid C. Constantinou <navidcy@users.noreply.github.com> Navid C. Constantinou <7112768+navidcy@users.noreply.github.com>
+Ruth Moorman <34052173+ruth-moorman@users.noreply.github.com> Ruth Moorman <rm2389@vdi-n22.novalocal>
+Thomas Moore <thomas.moore@csiro.au> Thomas-Moore-Creative <thomas.moore@csiro.au>
+Wilma Huneke <wilma.huneke@anu.edu.au> Wilma Huneke <Wilma.Huneke@anu.edu.au>
+Wilton Aguiar <70033934+willaguiar@users.noreply.github.com> Wilton Filho <wf4500@gadi-login-09.gadi.nci.org.au>
+Wilton Aguiar <70033934+willaguiar@users.noreply.github.com> Wilton Filho <wf4500@gadi-login-08.gadi.nci.org.au>
+Wilton Aguiar <70033934+willaguiar@users.noreply.github.com> Wilton Filho <wf4500@gadi-login-06.gadi.nci.org.au>
+Wilton Aguiar <70033934+willaguiar@users.noreply.github.com> Wilton Filho <wf4500@gadi-login-05.gadi.nci.org.au>
+Wilton Aguiar <70033934+willaguiar@users.noreply.github.com> Wilton Filho <wf4500@gadi-login-04.gadi.nci.org.au>
+Wilton Aguiar <70033934+willaguiar@users.noreply.github.com> Wilton Filho <wf4500@gadi-login-02.gadi.nci.org.au>
