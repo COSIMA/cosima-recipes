@@ -14,13 +14,14 @@
 # import sys
 # sys.path.insert(0, os.path.abspath('.'))
 
+import datetime
 from pathlib import Path
 
 
 # -- Project information -----------------------------------------------------
 
 project = 'COSIMA Cookbook'
-copyright = '2025, COSIMA'
+copyright = f'2018–{datetime.date.today().year}, COSIMA'
 author = 'COSIMA'
 
 
