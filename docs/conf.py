@@ -15,7 +15,10 @@
 # sys.path.insert(0, os.path.abspath('.'))
 
 import datetime
+import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent / "_ext"))
 
 
 # -- Project information -----------------------------------------------------
@@ -36,6 +39,7 @@ extensions = [
     'nbsphinx',
     'sphinx_reredirects',
     'sphinx_gallery.load_style',
+    'recipe_index',
 ]
 
 # Add any paths that contain templates here, relative to this directory.

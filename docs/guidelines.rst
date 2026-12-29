@@ -48,3 +48,32 @@ If including external images (i.e., not plots generated in the code) in
 notebooks, place them in the ``images/`` directory next to the
 notebook. Use the syntax ``![image caption](images/image.png)`` to
 include the image in the notebook.
+
+
+Recipe Tags and Index
+---------------------
+
+The :doc:`recipe-index` page is generated automatically during the Sphinx
+build by ``docs/_ext/recipe_index.py``. Each notebook is indexed by:
+
+1. **Imported Python packages** extracted from code cells (for example,
+   ``gsw``, ``xgcm``, ``xhistogram``, ``xesmf``, ``cartopy``, ``parcels``,
+   ``cf_xarray``, and ``sectionate``).
+2. **Common topics and techniques** detected automatically from code patterns
+   and headings (such as saving intermediate output with ``.to_netcdf`` or
+   ``.to_zarr``, Dask chunking, regridding, and sea-ice or water-mass analysis).
+3. **Optional author-defined tags** stored in the notebook's top-level
+   metadata.
+
+To attach custom tags to a notebook, add a ``"tags"`` list to the notebook's
+top-level metadata (in JupyterLab, open the *Property Inspector* sidebar ->
+*Advanced Tools* -> *Notebook Metadata*):
+
+.. code-block:: json
+
+   {
+     "tags": ["southern-ocean", "saving-output", "heat-budget"]
+   }
+
+Tags are normalized to lowercase hyphenated slugs and automatically appear on
+the :doc:`recipe-index` page the next time the documentation builds.

@@ -5,6 +5,7 @@ local_cc_test.db-journal
 dask-worker-space/
 
 docs/_build/
+docs/recipe-index.rst
 docs/Recipes/
 docs/Cooking-Lessons-101-Tutorials/
 docs/01-Cooking-Tutorials/
