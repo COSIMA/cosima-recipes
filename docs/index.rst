@@ -26,7 +26,8 @@ available Recipes to find something that better suits your 'taste' (i.e., your n
 The recipes are split into :doc:`easy-recipes` (i.e., easier/simpler recipes -- a good place
 to start after you've been through the :doc:`tutorials`), :doc:`advanced-recipes`
 (i.e. more elaborate/advanced recipes) and :doc:`regional-specialties` (i.e. recipes for regional
-configurations).
+configurations). You can also browse all tutorials and recipes by Python package, topic,
+or technique in the auto-generated :doc:`recipe-index`.
 
 The :doc:`COSIMA Cookbook tutorial <01-Cooking-Tutorials/01-Basics/01-Loading-Slicing-Dicing-Output>` is perhaps the best place to start.
 
@@ -43,6 +44,7 @@ The :doc:`COSIMA Cookbook tutorial <01-Cooking-Tutorials/01-Basics/01-Loading-Sl
    Easy Recipes <easy-recipes>
    Advanced Recipes <advanced-recipes>
    Regional Specialties <regional-specialties>
+   Recipe Index <recipe-index>
 
 .. toctree::
    :maxdepth: 2
